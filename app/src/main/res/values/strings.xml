@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">AndroidIsland</string>
+    <string name="notif_listener_label">AndroidIsland Notifications</string>
+    <string name="a11y_service_label">AndroidIsland Volume &amp; Paste Fallback</string>
+    <string name="a11y_description">Intercepts hardware volume keys for the compact Volume Island and provides automatic paste fallback when target apps do not support Android Drag &amp; Drop.</string>
+</resources>

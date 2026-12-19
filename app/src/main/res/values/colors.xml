@@ -1,0 +1,7 @@
+<resources>
+    <color name="bg_light">#F4F2EF</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="ink_dark">#111111</color>
+    <color name="mute_gray">#767676</color>
+    <color name="accent_blue">#2563EB</color>
+</resources>

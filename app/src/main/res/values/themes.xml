@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.AndroidIsland" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/bg_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorPrimary">@color/accent_blue</item>
+    </style>
+</resources>
